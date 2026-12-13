@@ -47,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.7,
     },
+    ...["/privacy", "/terms", "/support"].map((path) => ({
+      url: `${siteConfig.url}${path}`,
+      lastModified: new Date("2026-12-13T00:00:00Z"),
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    })),
     ...blogPosts.map((post) => ({
       url: `${siteConfig.url}/blogs/${post.slug}`,
       lastModified: new Date(`${post.date}T00:00:00Z`),
