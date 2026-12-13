@@ -31,12 +31,11 @@ export const mainNav: NavLink[] = [
   { label: "Contact", href: "/contact" },
 ];
 
+/** Small links row above the footer copyright line. */
 export const footerNav: NavLink[] = [
-  { label: "Home", href: "/" },
-  { label: "Our Platforms", href: "/#platforms" },
-  { label: "About", href: "/about" },
-  { label: "Founder", href: "/founder" },
-  { label: "Contact", href: "/contact" },
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms of Use", href: "/terms" },
+  { label: "Support", href: "/support" },
 ];
 
 /** Shown under the footer logo, separated by vertical rules. */
